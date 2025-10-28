@@ -1,25 +1,38 @@
-# Portfolio-Project
-My Portfolio Website Project
-# Portfolio Website  
+# Portfolio Website — Web Development Lab Assignment
 
-This is my personal portfolio website created as part of my **Web Development Assignment 01**.  
-It showcases my details, education, skills, and projects in a simple and clean layout using **HTML and CSS**.  
+## Project Overview
+This is a personal portfolio website created using **HTML and CSS** as part of the Web Development Lab Assignment.
 
-## Features  
-- Personal introduction and header section  
-- Education details  
-- Skills and achievements  
-- Links to my social profiles (GitHub, LinkedIn, etc.)  
-- Responsive and easy-to-navigate design  
+It includes:
+- Welcome Section
+- Education Details
+- About Me Section
+- Projects List
+- Technical Skills Table
+- Contact Me Form
 
-## How to View  
-1. Download/clone the repository.  
-2. Open the `index.html` file in any web browser.  
+## Features Implemented ✅
+- Clean and responsive layout using CSS
+- Navigation bar with internal links to page sections
+- Center-aligned Education, Projects, and Skills content
+- Contact Me form properly centered and styled
+- Table formatting with improved visuals
+- Profile image included and centered
 
-## Technologies Used  
-- HTML  
-- CSS  
+## Tools & Technologies Used
+- HTML5
+- CSS3
+- Google Fonts (Poppins)
 
----
-This project is made by **Anshika Kalhans (CSE Core, Section B, Roll No. 2501010060)**.
+## Project Structure
+- `index.html` → Main webpage
+- `style.css` → External stylesheet
+- `images/` → Contains profile picture
 
+## How to Run
+1. Download the project folder
+2. Open `index.html` in any browser (Chrome recommended)
+
+## Author
+**Anshika Kalhans**  
+B.Tech CSE — K.R. Mangalam University
